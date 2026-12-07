@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy — ROLUX STUDIOS</title>
+<meta name="description" content="How ROLUX STUDIOS handles information on this website and in its Android apps.">
+<link rel="icon" type="image/png" href="assets/rolux-symbol.png">
+<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})()</script>
+<style>
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/dm-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/dm-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/dm-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/dm-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/manrope-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/manrope-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/playfair-display-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:600;font-display:swap;src:url(assets/fonts/playfair-display-latin-600-italic.woff2) format('woff2')}
+*{box-sizing:border-box}html{color-scheme:light}
+:root{--bg:#f5f5f5;--ink:#171717;--muted:#5f5f5b;--line:#00000026;--acc:#a94a08;--orange:#fa8829;--sans:'DM Sans',Arial,sans-serif;--serif:'Playfair Display',Georgia,serif;--mono:'DM Mono',monospace;--display:Manrope,Arial,sans-serif}
+html[data-theme=dark]{--bg:#161616;--ink:#ececec;--muted:#b0b0b0;--line:#ffffff26;--acc:#fa8829;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.8 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:700 12px var(--display);letter-spacing:.16em}
+.actions{display:flex;align-items:center;gap:12px}.back{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted)}.back:hover{color:var(--acc)}
+.theme-toggle{width:42px;height:42px;display:grid;place-items:center;background:none;border:1px solid var(--line);color:inherit;cursor:pointer;padding:0}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.theme-toggle .i-sun{display:none}
+html[data-theme=dark] .theme-toggle .i-sun{display:block}html[data-theme=dark] .theme-toggle .i-moon{display:none}
+
+main{max-width:720px;margin:0 auto;padding:64px 24px 40px}
+.kicker{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--acc)}
+h1{font:500 clamp(40px,7vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:14px 0 10px}
+h2{font:500 26px/1.2 var(--serif);letter-spacing:-.02em;margin:46px 0 10px}
+p,li{color:var(--muted)}.lead{font-size:17px}ul{padding-left:20px}li{margin:6px 0}
+.date{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.stats-note{display:none}.stats-on .stats-note{display:list-item}
+a.mail{color:var(--acc)}
+footer{max-width:720px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="assets/rolux-symbol.png" width="34" height="27" alt=""><span>ROLUX STUDIOS</span></a><div class="actions"><a class="back" href="index.html">← Back to site</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
+<main>
+<div class="kicker">Privacy</div>
+<h1>Your information, kept simple.</h1>
+<div class="date">Last updated · 7 December 2026</div>
+<p class="lead">ROLUX STUDIOS is an independent studio in Kenya. This page explains what happens to your information when you use this website and our Android apps. We collect very little, so this is short.</p>
+
+<h2>This website</h2>
+<ul>
+<li>There are no accounts, no advertising and no tracking pixels. We do not use cookies.</li>
+<li>The fonts are served from this site, not from a third party.</li>
+<li class="stats-note">We count visits with GoatCounter, a privacy-friendly analytics service. It records basic figures such as which pages are viewed, the country, and the type of browser or device. It does not use cookies and does not build profiles of visitors.</li>
+<li>Your light or dark theme choice is saved in your own browser so the site remembers it. It stays on your device and we never receive it.</li>
+<li>The site is hosted on GitHub Pages. GitHub may process technical data such as your IP address when pages load, under its own privacy statement.</li>
+</ul>
+
+<h2>When you contact us</h2>
+<p>If you email or message us on WhatsApp, we receive what you send, such as your name, email address or phone number and your message. We use it only to reply to you and do not sell or share it. Email and WhatsApp are run by other companies with their own policies. To have your messages deleted, write to <a class="mail" href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a>.</p>
+
+<h2>Our Android apps</h2>
+<p>This covers our hymn apps (Nyimbo za Umoja, Majestic Hymnal, HymnalApp) and our media player.</p>
+<ul>
+<li>The hymn apps work offline. Favourites, bookmarks and the hymn you last opened are saved on your device only.</li>
+<li>The apps do not ask you to create an account and we do not collect, sell or share your personal information through them.</li>
+<li>The media player reads the video and audio files already on your device so it can play them. It does not upload them.</li>
+</ul>
+
+<h2>Other services</h2>
+<p>Mwalimu Swap is a separate service with its own accounts. This page does not cover it.</p>
+
+<h2>Children</h2>
+<p>We do not knowingly collect personal information from anyone, including children.</p>
+
+<h2>Changes and questions</h2>
+<p>If this page changes, we will update the date at the top. Questions are welcome at <a class="mail" href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a>.</p>
+</main>
+<footer>© <span id="y"></span> ROLUX STUDIOS · Kenya</footer>
+<script src="site-data.js"></script>
+<script>document.getElementById("y").textContent=new Date().getFullYear();if(window.SITE&&SITE.stats&&SITE.stats.goatcounter)document.documentElement.classList.add("stats-on")</script>
+<script>(function(){var d=document.documentElement,b=document.getElementById("themeToggle");if(!b)return;function l(){b.setAttribute("aria-label",d.getAttribute("data-theme")==="dark"?"Switch to light theme":"Switch to dark theme")}l();b.addEventListener("click",function(){var n=d.getAttribute("data-theme")==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}l()})})();</script>
+</body>
+</html>
