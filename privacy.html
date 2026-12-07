@@ -37,7 +37,6 @@ h1{font:500 clamp(40px,7vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:
 h2{font:500 26px/1.2 var(--serif);letter-spacing:-.02em;margin:46px 0 10px}
 p,li{color:var(--muted)}.lead{font-size:17px}ul{padding-left:20px}li{margin:6px 0}
 .date{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.stats-note{display:none}.stats-on .stats-note{display:list-item}
 a.mail{color:var(--acc)}
 footer{max-width:720px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 </style>
@@ -54,7 +53,9 @@ footer{max-width:720px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid
 <ul>
 <li>There are no accounts, no advertising and no tracking pixels. We do not use cookies.</li>
 <li>The fonts are served from this site, not from a third party.</li>
-<li class="stats-note">We count visits with GoatCounter, a privacy-friendly analytics service. It records basic figures such as which pages are viewed, the country, and the type of browser or device. It does not use cookies and does not build profiles of visitors.</li>
+<!-- Switch this on only when Cloudflare Web Analytics is enabled on the site (remove this line and the closing arrow):
+<li>We count visits with Cloudflare Web Analytics, a privacy-first service. It reports basic figures such as page views, country and browser type, without cookies and without tracking you across other sites.</li>
+-->
 <li>Your light or dark theme choice is saved in your own browser so the site remembers it. It stays on your device and we never receive it.</li>
 <li>The site is hosted on GitHub Pages. GitHub may process technical data such as your IP address when pages load, under its own privacy statement.</li>
 </ul>
@@ -80,8 +81,7 @@ footer{max-width:720px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid
 <p>If this page changes, we will update the date at the top. Questions are welcome at <a class="mail" href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a>.</p>
 </main>
 <footer>© <span id="y"></span> ROLUX STUDIOS · Kenya</footer>
-<script src="site-data.js"></script>
-<script>document.getElementById("y").textContent=new Date().getFullYear();if(window.SITE&&SITE.stats&&SITE.stats.goatcounter)document.documentElement.classList.add("stats-on")</script>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
 <script>(function(){var d=document.documentElement,b=document.getElementById("themeToggle");if(!b)return;function l(){b.setAttribute("aria-label",d.getAttribute("data-theme")==="dark"?"Switch to light theme":"Switch to dark theme")}l();b.addEventListener("click",function(){var n=d.getAttribute("data-theme")==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}l()})})();</script>
 </body>
 </html>
