@@ -1,30 +1,23 @@
-/* ROLUX STUDIOS - site data. This is the only file you edit to add or change projects.
-   Edit the text between quotes. Keep the commas and brackets exactly as they are.
-   Save it next to index.html, upload it to GitHub, done. No other file needs touching.
+/* ROLUX STUDIOS - project list. This is the only file you edit to add or change projects.
+   Edit the text between the quotes. Keep the commas, quotes and brackets exactly as they are.
 
-   TO ADD A PROJECT: copy one whole { ... } block inside "projects" (from { to the matching },),
-   paste it after the last one (put a comma between blocks) and change the words.
-   Numbering (01, 02, 03 ...) and layout are automatic. New projects appear in the order listed.
+   TO ADD A PROJECT: copy one whole { ... } block inside "projects" (from the opening { to its closing },),
+   paste it after the last block (with a comma between blocks) and change the words.
+   Numbers (01, 02, 03 ...) and layout are automatic. Projects appear in the order listed.
 
-   Fields (all optional except title and description):
-     title, category, status, live (true = orange dot), description, tags [list],
-     link {text, url}            one button-style link
-     apps [{text,url}|{text,soon:true}]   "Get the apps" row
-     note                        small line at the bottom
-     updated                     shows "Last updated · ..." (use it for projects still being built)
-     media.type:  "phone" (one tall screenshot, needs src, alt, label)
-                  "image" (one wide picture, needs src, alt, label)
-                  "dual"  (two screenshots: images [{src,alt},{src,alt}], label)
-                  "specs" (a feature list: items [...], label)
+   Fields (only title and description are required):
+     title, category, status, live (true = orange dot), description, tags [list of words],
+     link {text, url}                       one link under the tags
+     apps [{text, url}, {text, soon:true}]  the "Get the apps" row
+     note                                   small line at the bottom of the card
+     updated                                shows "Last updated · ..." (for projects still being built)
+     media.type:  "phone"  one tall screenshot (src, alt, label)
+                  "image"  one wide picture (src, alt, label)
+                  "dual"   two screenshots (images [{src,alt},{src,alt}], label)
+                  "specs"  a feature list (items [...], label)
                   or leave media out for a text-only card.
-   Put screenshots in the assets folder and use "assets/yourfile.webp" (webp or jpg/png).
-
-   VISITOR STATS: create a free account at goatcounter.com, pick a code (e.g. roluxstudios)
-   and put it in "goatcounter" below. Leave it "" to switch stats off. */
+   Put screenshots in the assets folder and write the name like "assets/yourfile.webp". */
 window.SITE = {
-  "stats": {
-    "goatcounter": ""
-  },
   "projects": [
     {
       "title": "Mwalimu Swap",
@@ -150,5 +143,3 @@ window.SITE = {
     }
   ]
 };
-
-(function(){var g=window.SITE&&SITE.stats&&SITE.stats.goatcounter;if(!g||location.protocol==="file:"||location.hostname==="localhost")return;var s=document.createElement("script");s.async=true;s.setAttribute("data-goatcounter","https://"+g+".goatcounter.com/count");s.src="https://gc.zgo.at/count.js";document.head.appendChild(s)})();
