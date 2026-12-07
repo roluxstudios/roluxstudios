@@ -20,7 +20,7 @@
 window.SITE = {
   "projects": [
     {
-      "title": "Mwalimu Swap",
+      "title": "Mwalimu-Swap",
       "category": "Education · Web platform",
       "status": "Live",
       "live": true,
