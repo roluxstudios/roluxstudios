@@ -27,7 +27,7 @@ window.SITE = {
       "media": {
         "type": "phone",
         "src": "assets/mwalimu-swap-mobile.webp",
-        "alt": "Mwalimu Swap mobile website showing its teacher mobility homepage",
+        "alt": "Mwalimu-Swap mobile website showing its teacher mobility homepage",
         "label": "Live platform · Kenya"
       },
       "description": "A private teacher-mobility platform designed to help TSC-employed teachers discover compatible mutual station-swap partners through structured profiles, verification and a coordinated matching process.",
