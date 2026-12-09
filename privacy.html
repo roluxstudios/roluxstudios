@@ -1,85 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141413">
 <title>Privacy — ROLUX STUDIOS</title>
-<meta name="description" content="How ROLUX STUDIOS handles information on this website and in its Android apps.">
-<link rel="icon" type="image/png" href="assets/rolux-symbol.png">
-<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})()</script>
-<style>
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/dm-sans-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/dm-sans-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/dm-sans-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-mono-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/dm-mono-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/manrope-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/manrope-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/playfair-display-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Playfair Display';font-style:italic;font-weight:600;font-display:swap;src:url(assets/fonts/playfair-display-latin-600-italic.woff2) format('woff2')}
-*{box-sizing:border-box}html{color-scheme:light}
-:root{--bg:#f5f5f5;--ink:#171717;--muted:#5f5f5b;--line:#00000026;--acc:#a94a08;--orange:#fa8829;--sans:'DM Sans',Arial,sans-serif;--serif:'Playfair Display',Georgia,serif;--mono:'DM Mono',monospace;--display:Manrope,Arial,sans-serif}
-html[data-theme=dark]{--bg:#161616;--ink:#ececec;--muted:#b0b0b0;--line:#ffffff26;--acc:#fa8829;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.8 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:700 12px var(--display);letter-spacing:.16em}
-.actions{display:flex;align-items:center;gap:12px}.back{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted)}.back:hover{color:var(--acc)}
-.theme-toggle{width:42px;height:42px;display:grid;place-items:center;background:none;border:1px solid var(--line);color:inherit;cursor:pointer;padding:0}
-.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.theme-toggle .i-sun{display:none}
-html[data-theme=dark] .theme-toggle .i-sun{display:block}html[data-theme=dark] .theme-toggle .i-moon{display:none}
+<meta name="description" content="How ROLUX STUDIOS handles information when you visit this website or contact the studio.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://roluxstudios.github.io/roluxstudios/privacy.html">
+<meta property="og:site_name" content="ROLUX STUDIOS">
+<meta property="og:title" content="Privacy — ROLUX STUDIOS">
+<meta property="og:description" content="How ROLUX STUDIOS handles information when you visit this website or contact the studio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roluxstudios.github.io/roluxstudios/privacy.html">
+<meta property="og:image" content="https://roluxstudios.github.io/roluxstudios/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy — ROLUX STUDIOS">
+<meta name="twitter:description" content="How ROLUX STUDIOS handles information when you visit this website or contact the studio.">
+<meta name="twitter:image" content="https://roluxstudios.github.io/roluxstudios/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="ROLUX STUDIOS Journal" href="feed.xml">
+<meta name="apple-mobile-web-app-title" content="ROLUX">
+<meta name="mobile-web-app-capable" content="yes">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})()</script>
+<link rel="stylesheet" href="site.css">
 
-main{max-width:720px;margin:0 auto;padding:64px 24px 40px}
-.kicker{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--acc)}
-h1{font:500 clamp(40px,7vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:14px 0 10px}
-h2{font:500 26px/1.2 var(--serif);letter-spacing:-.02em;margin:46px 0 10px}
-p,li{color:var(--muted)}.lead{font-size:17px}ul{padding-left:20px}li{margin:6px 0}
-.date{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-a.mail{color:var(--acc)}
-footer{max-width:720px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-</style>
 </head>
 <body>
-<header><a class="brand" href="index.html"><img src="assets/rolux-symbol.png" width="34" height="27" alt=""><span>ROLUX STUDIOS</span></a><div class="actions"><a class="back" href="index.html">← Back to site</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
-<main>
-<div class="kicker">Privacy</div>
-<h1>Your information, kept simple.</h1>
-<div class="date">Last updated · 7 December 2026</div>
-<p class="lead">ROLUX STUDIOS is an independent studio in Kenya. This page explains what happens to your information when you use this website and our Android apps. We collect very little, so this is short.</p>
-
-<h2>This website</h2>
-<ul>
-<li>There are no accounts, no advertising and no tracking pixels. We do not use cookies.</li>
-<li>The fonts are served from this site, not from a third party.</li>
-<li>We count visits with Cloudflare Web Analytics, a privacy-first service. It reports basic figures such as page views, country and browser type, without cookies and without tracking you across other sites.</li>
-<li>Your light or dark theme choice is saved in your own browser so the site remembers it. It stays on your device and we never receive it.</li>
-<li>The site is hosted on GitHub Pages. GitHub may process technical data such as your IP address when pages load, under its own privacy statement.</li>
-</ul>
-
-<h2>When you contact us</h2>
-<p>If you email or message us on WhatsApp, we receive what you send, such as your name, email address or phone number and your message. We use it only to reply to you and do not sell or share it. Email and WhatsApp are run by other companies with their own policies. To have your messages deleted, write to <a class="mail" href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a>.</p>
-
-<h2>Our Android apps</h2>
-<p>This covers our hymn apps (Nyimbo za Umoja, Majestic Hymnal, HymnalApp) and our media player.</p>
-<ul>
-<li>The hymn apps work offline. Favourites, bookmarks and the hymn you last opened are saved on your device only.</li>
-<li>The apps do not ask you to create an account and we do not collect, sell or share your personal information through them.</li>
-<li>The media player reads the video and audio files already on your device so it can play them. It does not upload them.</li>
-</ul>
-
-<h2>Other services</h2>
-<p>Mwalimu Swap is a separate service with its own accounts. This page does not cover it.</p>
-
-<h2>Children</h2>
-<p>We do not knowingly collect personal information from anyone, including children.</p>
-
-<h2>Changes and questions</h2>
-<p>If this page changes, we will update the date at the top. Questions are welcome at <a class="mail" href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline"><span>Independent digital studio <strong>·</strong> Kenya</span><span class="right">Innovate · Develop · Inspire</span></div>
+<header><div class="wrap nav"><a class="brand" href="index.html" aria-label="ROLUX STUDIOS home"><img src="assets/rolux-symbol.png" width="34" height="27" alt=""><span class="wm"><b>ROLUX</b><i>STUDIOS</i></span></a><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="index.html#work">Selected work</a><a href="index.html#approach">Approach</a><a href="index.html#capabilities">Capabilities</a><a href="index.html#services">Services</a><a href="index.html#studio">The studio</a><a href="index.html#contact">Contact</a></nav><div class="nav-actions"><a class="nav-cta" href="index.html#brief">Start a conversation ↗</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div><button class="menu" id="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks">☰</button></div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Privacy</span></nav><div class="kicker">Studio information</div><h1>Privacy, <em>plainly.</em></h1><p class="lede">A straightforward explanation of what happens when you visit this website or contact ROLUX STUDIOS.</p><p class="post-meta">Last updated · 8 December 2026</p></div></section>
+<section class="wrap art-layout" style="grid-template-columns:minmax(0,760px);justify-content:center"><article class="art-body">
+<h2>1. Information you choose to share</h2><p>When you contact ROLUX STUDIOS by email or WhatsApp, the information you include—such as your name, contact details and project description—is shared with the studio so we can respond to your enquiry.</p>
+<h2>2. Project brief on this website</h2><p>The project brief form currently prepares a message for you to send by email or WhatsApp. It does not submit your brief to a ROLUX STUDIOS server. Your information is shared only if you choose to send the prepared message through the selected service.</p>
+<h2>3. Theme preference</h2><p>If you switch between light and dark appearance, this website stores that preference in your browser's local storage so it can be remembered on your next visit. This preference remains on your device and is not sent to the studio.</p>
+<h2>4. Hosting and third-party services</h2><p>This website is published using GitHub Pages. The hosting provider may process technical information as part of delivering and securing the website. If you follow an email or WhatsApp link, that service handles your interaction under its own privacy terms.</p>
+<h2>5. Analytics and advertising</h2><p>No advertising or analytics tracking is currently enabled in the website source supplied for this release.</p>
+<h2>6. How information is used</h2><p>Information you send directly to the studio is used to respond to your enquiry, discuss a potential project and provide relevant follow-up. ROLUX STUDIOS does not sell your enquiry details.</p>
+<h2>7. Your choices</h2><p>You can choose what information to include in a message. You can also clear the saved theme preference through your browser's site-data settings. To ask about information you have sent to the studio, contact us using the details below.</p>
+<h2>8. Contact</h2><p>For privacy questions, contact <a href="mailto:roluxstudios735@gmail.com">roluxstudios735@gmail.com</a> or WhatsApp <a href="https://wa.me/254710641256">+254 710 641 256</a>.</p>
+<p class="post-meta">This notice describes the current website implementation. It should be reviewed if the site adds analytics, advertising, server-side forms, accounts or other data-processing features.</p>
+</article></section>
 </main>
-<footer>© <span id="y"></span> ROLUX STUDIOS · Kenya</footer>
-<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
-<script>(function(){var d=document.documentElement,b=document.getElementById("themeToggle");if(!b)return;function l(){b.setAttribute("aria-label",d.getAttribute("data-theme")==="dark"?"Switch to light theme":"Switch to dark theme")}l();b.addEventListener("click",function(){var n=d.getAttribute("data-theme")==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}l()})})();</script>
+<footer><div class="wrap"><div class="footer-top"><a class="footer-brand" href="index.html#home"><img src="assets/rolux-symbol.png" width="34" height="27" alt=""><span class="wm"><b>ROLUX</b><i>STUDIOS</i></span></a><span class="footer-motto">Innovate · Develop · Inspire</span><div class="footer-contacts"><a href="mailto:roluxstudios735@gmail.com">Email</a><a href="https://wa.me/254710641256" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="journal.html">Journal</a><a href="press.html">Press kit</a><a href="privacy.html">Privacy</a></div><a class="back-top" href="#main">Back to top ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> ROLUX STUDIOS</span><span>Independent digital product &amp; software studio · Kenya</span></div></div></footer>
+<a class="wa-fab" href="https://wa.me/254710641256?text=Hello%20ROLUX%20STUDIOS%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with ROLUX STUDIOS on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<script src="site.js"></script>
+<script src="site-extras.js"></script>
 </body>
 </html>
