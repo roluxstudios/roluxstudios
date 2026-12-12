@@ -368,7 +368,7 @@ window.SITE = {
       "iso": "2026-11-18",
       "date": "Nov 2026",
       "tag": "In development",
-      "cover": { "image": "assets/nyimbo-za-umoja-android.webp", "alt": "Nyimbo za Umoja Android application" },
+      "cover": { "image": "assets/majestic-hymnal-notation-android.webp", "alt": "Majestic Hymnal showing \"The Lily of the Valley\" with staves and notes drawn from music data" },
       "title": "HymnalApp: drawing hymns from music data",
       "summary": "Why we’re rendering staves and notes from data instead of scanning pages.",
       "body": [
